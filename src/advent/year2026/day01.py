@@ -1,3 +1,6 @@
+from common.list import List
+
+
 class Year2026Day01:
     def solve_part1(self, text: str) -> int:
         # find the three most common IDs
@@ -16,9 +19,4 @@ class Year2026Day01:
     @staticmethod
     def _parse_counts(text: str)-> dict[int, int]:
         # input is a linebreak-delimited list of IDs
-        ids = list(map(int, text.splitlines()))
-
-        counts : dict[int, int] = {}
-        for i in ids:
-            counts[i] = counts.get(i, 0) + 1
-        return counts
+        return List(map(int, text.splitlines())).get_counts()
