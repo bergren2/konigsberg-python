@@ -7,7 +7,7 @@ class Problem36:
     def __init__(self):
         pass
 
-    def solve(self, limit):
+    def solve(self, limit: int) -> int:
         return sum(Problem36.pali_check(limit))
 
     @staticmethod
