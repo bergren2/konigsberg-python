@@ -3,5 +3,5 @@
   <component name="Black">
     <option name="sdkName" value="Python 3.11 (konigsberg-python)" />
   </component>
-  <component name="ProjectRootManager" version="2" project-jdk-name="Python 3.11 (konigsberg-python)" project-jdk-type="Python SDK" />
+  <component name="ProjectRootManager" version="2" project-jdk-name="~/Workspaces/konigsberg-python/.venv" project-jdk-type="Python SDK" />
 </project>
