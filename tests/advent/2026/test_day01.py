@@ -1,5 +1,5 @@
 from advent.year2026.day01 import Year2026Day01 as Day01
-from tests.common.helpers import Helpers
+from tests.testhelpers.helpers import Helpers
 
 
 def test_part1():
